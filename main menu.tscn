@@ -1,0 +1,135 @@
+[gd_scene load_steps=17 format=3 uid="uid://bh1gl8h17uqh2"]
+
+[ext_resource type="Script" uid="uid://ccusdjq6mwjxa" path="res://main_menu.gd" id="1_7mewq"]
+[ext_resource type="Texture2D" uid="uid://byk20ni30yig1" path="res://Traps/Falling Platforms/1.png" id="2_5d0og"]
+[ext_resource type="Texture2D" uid="uid://cei3wkf6o13m2" path="res://Traps/Falling Platforms/2.png" id="3_mw7qi"]
+[ext_resource type="Texture2D" uid="uid://ce60g7ecel0w7" path="res://Traps/Falling Platforms/3.png" id="4_n1emc"]
+[ext_resource type="Texture2D" uid="uid://tob85fwumov" path="res://Traps/Falling Platforms/4.png" id="5_gym6g"]
+[ext_resource type="FontFile" uid="uid://cwo6xkaltlabs" path="res://Traps/Spikes/Christmas Market.otf" id="6_7bqju"]
+[ext_resource type="Texture2D" uid="uid://docjftdfry2uu" path="res://Main Characters/Pink Man/Fall (32x32).png" id="7_mw7qi"]
+[ext_resource type="AudioStream" uid="uid://buduhbp3l5h38" path="res://Traps/Falling Platforms/main menu.mp3" id="8_n1emc"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_r6v61"]
+texture = ExtResource("2_5d0og")
+modulate_color = Color(0.572277, 0.323096, 0.999993, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_jybf4"]
+texture = ExtResource("3_mw7qi")
+modulate_color = Color(6.257e-07, 0.5392, 0.541827, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_ixj22"]
+texture = ExtResource("4_n1emc")
+modulate_color = Color(0.733884, 0.740763, 0.308228, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_3ug8y"]
+texture = ExtResource("5_gym6g")
+modulate_color = Color(0.662745, 0.576471, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_0tb1q"]
+bg_color = Color(0.516174, 0.326951, 0.0708823, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_7mewq"]
+bg_color = Color(0.841617, 0.511193, 0.122541, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_bajiw"]
+bg_color = Color(0.239832, 0.377578, 0.154711, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_f0j1r"]
+bg_color = Color(0.608768, 0.629884, 0.214674, 1)
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_7mewq")
+
+[node name="Panel" type="Panel" parent="."]
+offset_right = 580.0
+offset_bottom = 347.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_r6v61")
+
+[node name="Panel2" type="Panel" parent="."]
+offset_left = 580.0
+offset_right = 1153.0
+offset_bottom = 347.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_jybf4")
+
+[node name="Panel3" type="Panel" parent="."]
+offset_top = 347.0
+offset_right = 580.0
+offset_bottom = 649.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_ixj22")
+
+[node name="Panel4" type="Panel" parent="."]
+offset_left = 580.0
+offset_top = 347.0
+offset_right = 1150.0
+offset_bottom = 647.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_3ug8y")
+
+[node name="Button" type="Button" parent="."]
+offset_left = 248.0
+offset_top = 242.0
+offset_right = 865.0
+offset_bottom = 407.0
+theme_override_colors/font_disabled_color = Color(0, 0.360784, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0, 0.376471, 0, 1)
+theme_override_colors/font_hover_color = Color(0, 0.341176, 0, 1)
+theme_override_colors/icon_disabled_color = Color(0, 0.341176, 0, 1)
+theme_override_colors/icon_hover_pressed_color = Color(0, 0.360784, 0, 1)
+theme_override_colors/icon_hover_color = Color(0, 0.337255, 0, 1)
+theme_override_colors/icon_pressed_color = Color(0, 0.380392, 0, 1)
+theme_override_colors/icon_focus_color = Color(0, 0.376471, 0, 1)
+theme_override_colors/icon_normal_color = Color(0, 0.403922, 0, 1)
+theme_override_colors/font_outline_color = Color(0, 0.415686, 0, 1)
+theme_override_colors/font_color = Color(0, 0.368627, 0, 1)
+theme_override_colors/font_focus_color = Color(0, 0.423529, 0, 1)
+theme_override_colors/font_pressed_color = Color(0, 0.476484, 0, 1)
+theme_override_font_sizes/font_size = 50
+theme_override_styles/hover = SubResource("StyleBoxFlat_0tb1q")
+theme_override_styles/normal = SubResource("StyleBoxFlat_7mewq")
+text = "Begin from the first level!"
+
+[node name="Button2" type="Button" parent="."]
+offset_left = 248.0
+offset_top = 423.0
+offset_right = 864.0
+offset_bottom = 582.0
+theme_override_colors/font_disabled_color = Color(0.72549, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.701961, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.717647, 0, 0, 1)
+theme_override_colors/icon_disabled_color = Color(0.701961, 0, 0, 1)
+theme_override_colors/icon_hover_pressed_color = Color(0.690196, 0, 0, 1)
+theme_override_colors/icon_hover_color = Color(0.65098, 0, 0, 1)
+theme_override_colors/icon_pressed_color = Color(0.705882, 0, 0, 1)
+theme_override_colors/icon_focus_color = Color(0.686275, 0, 0, 1)
+theme_override_colors/icon_normal_color = Color(0.658824, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.670588, 0, 0, 1)
+theme_override_colors/font_color = Color(0.623529, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0.719454, 2.55093e-06, 5.77569e-07, 1)
+theme_override_colors/font_pressed_color = Color(0.726027, 0.00128376, 0.000703864, 1)
+theme_override_font_sizes/font_size = 43
+theme_override_styles/hover = SubResource("StyleBoxFlat_bajiw")
+theme_override_styles/normal = SubResource("StyleBoxFlat_f0j1r")
+text = "Choose from all bonus levels!"
+
+[node name="Label" type="Label" parent="."]
+offset_left = 107.0
+offset_top = 53.0
+offset_right = 1034.0
+offset_bottom = 174.0
+theme_override_colors/font_color = Color(0.460127, 0.966815, 0, 1)
+theme_override_fonts/font = ExtResource("6_7bqju")
+theme_override_font_sizes/font_size = 94
+text = "More bonus levels for stardust ;-)"
+
+[node name="Fall(32x32)" type="Sprite2D" parent="."]
+texture_filter = 1
+position = Vector2(983, 386)
+scale = Vector2(5.96875, 5.6875)
+texture = ExtResource("7_mw7qi")
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+stream = ExtResource("8_n1emc")
+volume_db = 24.0
+autoplay = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]

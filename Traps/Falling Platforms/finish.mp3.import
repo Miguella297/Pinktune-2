@@ -1,0 +1,19 @@
+[remap]
+
+importer="mp3"
+type="AudioStreamMP3"
+uid="uid://cdyr5c78r6084"
+path="res://.godot/imported/finish.mp3-e2f5c695f42640be8409816d53540d25.mp3str"
+
+[deps]
+
+source_file="res://Traps/Falling Platforms/finish.mp3"
+dest_files=["res://.godot/imported/finish.mp3-e2f5c695f42640be8409816d53540d25.mp3str"]
+
+[params]
+
+loop=true
+loop_offset=0.0
+bpm=0.0
+beat_count=0
+bar_beats=4

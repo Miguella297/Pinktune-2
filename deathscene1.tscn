@@ -1,0 +1,130 @@
+[gd_scene load_steps=16 format=3 uid="uid://d0txjsl3cqdi0"]
+
+[ext_resource type="Script" uid="uid://hkeqv5fwyi34" path="res://deathscene_1.gd" id="1_ndvid"]
+[ext_resource type="FontFile" uid="uid://5sg0h560va7" path="res://Traps/Trampoline/Traps/SwirlyCanalope_PERSONAL_USE_ONLY.otf" id="1_tosnh"]
+[ext_resource type="Texture2D" uid="uid://oqm7cu1x3n1g" path="res://Traps/Falling Platforms/Screenshot 2025-12-09 230225.png" id="2_ghsy8"]
+[ext_resource type="Texture2D" uid="uid://b1tlebwg6utp0" path="res://Traps/Falling Platforms/Screenshot 2025-12-09 230242.png" id="3_qq4fy"]
+[ext_resource type="Texture2D" uid="uid://c50o20dmcgu0j" path="res://Traps/Falling Platforms/Screenshot 2025-12-09 230300.png" id="4_cxhhr"]
+[ext_resource type="Texture2D" uid="uid://btkmhtj1uwfw7" path="res://Traps/Falling Platforms/Screenshot 2025-12-09 230319.png" id="5_fctfl"]
+[ext_resource type="AudioStream" uid="uid://djlcy4up83vxf" path="res://Traps/Falling Platforms/death.mp3" id="7_qq4fy"]
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_0gh6x"]
+texture = ExtResource("2_ghsy8")
+modulate_color = Color(0.215688, 0.417441, 0.417648, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_rqd80"]
+texture = ExtResource("3_qq4fy")
+modulate_color = Color(0.98553, 0.345392, 1, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_anyl6"]
+texture = ExtResource("4_cxhhr")
+modulate_color = Color(0.589096, 0.589096, 0.589096, 1)
+
+[sub_resource type="StyleBoxTexture" id="StyleBoxTexture_1lxok"]
+texture = ExtResource("5_fctfl")
+modulate_color = Color(1, 0.760784, 1, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_tosnh"]
+bg_color = Color(0.50981, 0.298162, 0.0244426, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_ndvid"]
+bg_color = Color(0.7265, 0.579583, 0.176772, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1yxlx"]
+bg_color = Color(0.304177, 0.386785, 0.133246, 1)
+
+[sub_resource type="StyleBoxFlat" id="StyleBoxFlat_1tpxa"]
+bg_color = Color(0.606785, 0.714847, 0.304287, 1)
+
+[node name="Node2D" type="Node2D"]
+script = ExtResource("1_ndvid")
+
+[node name="Panel" type="Panel" parent="."]
+offset_right = 576.0
+offset_bottom = 343.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_0gh6x")
+
+[node name="Panel2" type="Panel" parent="."]
+offset_left = 576.0
+offset_right = 1153.0
+offset_bottom = 344.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_rqd80")
+
+[node name="Panel3" type="Panel" parent="."]
+offset_left = 1.0
+offset_top = 343.0
+offset_right = 576.0
+offset_bottom = 649.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_anyl6")
+
+[node name="Panel4" type="Panel" parent="."]
+offset_left = 576.0
+offset_top = 344.0
+offset_right = 1152.0
+offset_bottom = 647.0
+theme_override_styles/panel = SubResource("StyleBoxTexture_1lxok")
+
+[node name="Label" type="Label" parent="."]
+offset_left = 258.0
+offset_top = 92.0
+offset_right = 679.0
+offset_bottom = 148.0
+theme_override_colors/font_color = Color(9.77054e-06, 0.715508, 0, 1)
+theme_override_fonts/font = ExtResource("1_tosnh")
+theme_override_font_sizes/font_size = 90
+text = "Ah Hell Nah, you died."
+
+[node name="Button" type="Button" parent="."]
+offset_left = 145.0
+offset_top = 224.0
+offset_right = 989.0
+offset_bottom = 396.0
+theme_override_colors/font_disabled_color = Color(0.854902, 0, 0, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.807843, 0, 0, 1)
+theme_override_colors/font_hover_color = Color(0.807843, 0, 0, 1)
+theme_override_colors/icon_disabled_color = Color(0.788235, 0, 0, 1)
+theme_override_colors/icon_hover_pressed_color = Color(0.827451, 0, 0, 1)
+theme_override_colors/icon_hover_color = Color(0.811765, 0, 0, 1)
+theme_override_colors/icon_pressed_color = Color(0.811765, 0, 0, 1)
+theme_override_colors/icon_focus_color = Color(0.8, 0, 0, 1)
+theme_override_colors/icon_normal_color = Color(0.839216, 0, 0, 1)
+theme_override_colors/font_outline_color = Color(0.811765, 0, 0, 1)
+theme_override_colors/font_color = Color(0.847059, 0, 0, 1)
+theme_override_colors/font_focus_color = Color(0.768627, 0, 0, 1)
+theme_override_colors/font_pressed_color = Color(0.827451, 0, 0, 1)
+theme_override_font_sizes/font_size = 60
+theme_override_styles/hover = SubResource("StyleBoxFlat_tosnh")
+theme_override_styles/normal = SubResource("StyleBoxFlat_ndvid")
+text = "Make sure to try again!"
+
+[node name="Button2" type="Button" parent="."]
+offset_left = 145.0
+offset_top = 425.0
+offset_right = 992.0
+offset_bottom = 585.0
+theme_override_colors/font_disabled_color = Color(0.405178, 0.592296, 1, 1)
+theme_override_colors/font_hover_pressed_color = Color(0.372455, 0.567747, 1, 1)
+theme_override_colors/font_hover_color = Color(0.431285, 0.611584, 1, 1)
+theme_override_colors/icon_disabled_color = Color(0.365898, 0.562773, 1, 1)
+theme_override_colors/icon_hover_pressed_color = Color(0.372455, 0.567747, 1, 1)
+theme_override_colors/icon_hover_color = Color(0.239887, 0.462761, 1, 1)
+theme_override_colors/icon_pressed_color = Color(0.286691, 0.501014, 1, 1)
+theme_override_colors/icon_focus_color = Color(0.286692, 0.501014, 1, 1)
+theme_override_colors/icon_normal_color = Color(0.286691, 0.501014, 1, 1)
+theme_override_colors/font_outline_color = Color(0.199212, 0.428186, 1, 1)
+theme_override_colors/font_color = Color(0.266702, 0.484859, 1, 1)
+theme_override_colors/font_focus_color = Color(0.137593, 0.568243, 0.613193, 1)
+theme_override_colors/font_pressed_color = Color(0.271179, 0.544958, 0.909829, 1)
+theme_override_font_sizes/font_size = 50
+theme_override_styles/hover = SubResource("StyleBoxFlat_1yxlx")
+theme_override_styles/normal = SubResource("StyleBoxFlat_1tpxa")
+text = "To main menu cause yall fed up"
+
+[node name="AudioStreamPlayer2D" type="AudioStreamPlayer2D" parent="."]
+position = Vector2(576, 344)
+stream = ExtResource("7_qq4fy")
+volume_db = 24.0
+autoplay = true
+
+[connection signal="pressed" from="Button" to="." method="_on_button_pressed"]
+[connection signal="pressed" from="Button2" to="." method="_on_button_2_pressed"]
